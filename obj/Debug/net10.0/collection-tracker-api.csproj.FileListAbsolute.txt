@@ -163,3 +163,4 @@
 /Users/valerylot/Desktop/CodeStack Level 2/Homework/Collection Tracker - LotV/collection-tracker-api/obj/Debug/net10.0/collection-tracker-api.pdb
 /Users/valerylot/Desktop/CodeStack Level 2/Homework/Collection Tracker - LotV/collection-tracker-api/obj/Debug/net10.0/collection-tracker-api.genruntimeconfig.cache
 /Users/valerylot/Desktop/CodeStack Level 2/Homework/Collection Tracker - LotV/collection-tracker-api/obj/Debug/net10.0/ref/collection-tracker-api.dll
+/Users/valerylot/Desktop/CodeStack Level 2/Homework/Collection Tracker - LotV/collection-tracker-api/obj/Debug/net10.0/collection-tracker-api.sourcelink.json
