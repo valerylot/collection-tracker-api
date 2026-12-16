@@ -22,7 +22,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
     {
-        policy.WithOrigins("http://localhost:3000")
+        policy.WithOrigins("http://localhost:3000", "https://collection-tracker-frontend.vercel.app/")
         .AllowAnyHeader()
         .AllowAnyMethod();
     });
