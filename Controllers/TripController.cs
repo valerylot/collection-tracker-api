@@ -42,13 +42,6 @@ namespace collection_tracker_api.Controllers
         {
             List<ReadTripDto> trips = await _services.GetAllAsync();
 
-            bool isExisting = trips.Any(t => t.City == dto.City);
-
-            if (isExisting)
-            {
-                return Conflict($"The trip {dto.City} is already in the database.");
-            }
-
             ReadTripDto trip = await _services.CreateAsync(dto);
 
            return CreatedAtAction(nameof(GetById), new{id = trip.Id}, trip);
@@ -61,7 +54,7 @@ namespace collection_tracker_api.Controllers
 
             if(trip is null)
             {
-                return NotFound($"No trip found wit ID {id}.");
+                return NotFound($"No trip found with ID {id}.");
             }
 
             return Ok(trip);
